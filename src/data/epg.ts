@@ -6,12 +6,12 @@ import { startOfDay } from '../lib/time'
 import { CHANNELS, REAL_CHANNEL } from './channels'
 import type { Channel, Genre } from './channels'
 
-// The provided recording URL is relative: it always points at a 30s window that aired
-// 9873s..9843s (~2h44m) ago. It is not tied to any programme, so we attach it to
-// whichever mock programme of the real channel was on air at that moment.
-const SAMPLE_RECORDING_OFFSET_SEC = 9858 // middle of the window
-export const SAMPLE_RECORDING_URL =
-  'https://tr.cdvr.cdn.cgates.lt/dash-wv/cdvr-jitp-enc/eid/560407/rid-TID~560407~now-9873s~now-9843s~dynamic__variant-default.mpd'
+// The sample recording: a public Widevine-encrypted test clip (Shaka Player demo assets).
+// It is not tied to any programme, so we attach it to whichever mock programme of the
+// real channel was on air about 2h44m ago. With no licence server it cannot be decrypted,
+// and the player says so.
+const SAMPLE_RECORDING_OFFSET_SEC = 9858
+export const SAMPLE_RECORDING_URL = 'https://storage.googleapis.com/shaka-demo-assets/angel-one-widevine/dash.mpd'
 
 export interface Programme {
   id: string

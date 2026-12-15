@@ -5,10 +5,10 @@ import type { CategoryFilter } from './CategoryFilters'
 // The user's channel orders, kept in this browser only. All and every category have their
 // own independent order, stored as channel ids. Channels missing from a saved order (new
 // ones, or a changed category) keep their default place after the rest.
-const KEY = 'cgates-tv.channel-orders'
+const KEY = 'tv-guide.channel-orders'
 // Before per-category orders there was one shared order; it is migrated once (see below)
 // and left in place, untouched.
-const LEGACY_KEY = 'cgates-tv.channel-order'
+const LEGACY_KEY = 'tv-guide.channel-order'
 
 type Orders = Partial<Record<CategoryFilter, string[]>>
 interface Stored {

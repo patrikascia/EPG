@@ -105,9 +105,9 @@ function readTracks(player: shaka.Player) {
   return { audio: [...byKey.values()], text, textVisible: text.some((t) => t.active) }
 }
 
-// Licence server for Widevine-protected streams (the recordings). None was provided for
-// this prototype, so it is empty and protected recordings cannot be decrypted. Set it in
-// .env.local once CGates supplies one; see README.
+// Licence server for Widevine-protected streams (the recordings). None is configured in
+// this prototype, so protected recordings cannot be decrypted. Set it in .env.local to
+// enable them; see README.
 const WIDEVINE_LICENSE_URL: string = import.meta.env.VITE_WIDEVINE_LICENSE_URL ?? ''
 
 const { Code, Category } = shaka.util.Error

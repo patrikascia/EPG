@@ -12,7 +12,7 @@ import { rowShift, useChannelDrag } from './useChannelDrag'
 interface Props {
   guide: Guide
   now: number
-  /** Selected programme (green). Changes on click. */
+  /** Selected programme (red). Changes on click. */
   selectedId: string | null
   onSelect: (p: Programme) => void
   onHover: (p: Programme | null) => void

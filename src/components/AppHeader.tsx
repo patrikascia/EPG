@@ -4,10 +4,9 @@ export default function AppHeader() {
   const now = useNow(5_000)
   return (
     <header className="app-header">
-      <div className="brand" aria-label="CGates TV">
+      <div className="brand" aria-label="TV">
         <span className="brand-mark" aria-hidden="true" />
-        <span className="brand-name">CGates</span>
-        <span className="brand-product">TV</span>
+        <span className="brand-name">TV</span>
       </div>
 
       <nav className="app-nav" aria-label="Main">

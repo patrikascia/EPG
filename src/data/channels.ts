@@ -1,5 +1,6 @@
-// Only ONE channel has a real stream. Every other channel below is demo data used to
-// make the guide look realistic; they have no stream and the UI says so.
+// Only ONE channel has a stream: a public DASH-IF test stream standing in for a real
+// channel. Every other channel below is demo data used to make the guide look realistic;
+// they have no stream and the UI says so.
 
 export interface Channel {
   id: string
@@ -22,13 +23,14 @@ export type Genre = 'general' | 'news' | 'sport' | 'film' | 'docs' | 'kids' | 'm
 export type Category = 'music' | 'history' | 'sport' | 'movies'
 export const CATEGORIES: Category[] = ['music', 'history', 'sport', 'movies']
 
-export const LIVE_URL = 'https://tr.live.cdn.cgates.lt/live/dash/560407/index.mpd'
+// DASH-IF live simulator: a test picture with a clock, 3 minutes of time-shift (tsbd_180).
+export const LIVE_URL = 'https://livesim2.dashif.org/livesim2/tsbd_180/testpic_2s/Manifest.mpd'
 
 export const REAL_CHANNEL: Channel = {
-  id: '560407',
+  id: 'test-channel',
   number: 1,
-  name: 'TV 560407',
-  monogram: '407',
+  name: 'Test Channel',
+  monogram: 'TC',
   genre: 'general',
   category: 'movies',
   streamUrl: LIVE_URL,

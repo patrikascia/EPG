@@ -15,7 +15,8 @@
   --rec: #d9a948;
   --focus-bg: #f4f5f7;
   --focus-text: #0a0b0d;
-  --brand: #21b14b; /* CGates green: keyboard focus, selection, current page */
+  --brand: #e11d48; /* brand red: hover, selection, current page */
+  --on-brand: #fff; /* text and icons on a brand-red surface */
   --radius: 0.375rem;
   --pad-x: 3rem;
   --ease: cubic-bezier(0.2, 0, 0, 1);
@@ -64,14 +65,14 @@ kbd {
   border: 2px solid transparent;
 }
 /* Buttons stay dark in every state except while pressed:
-   rest = neutral border, hover and keyboard focus = the same single green border,
-   pressed = green fill with dark text. */
+   rest = neutral border, hover and keyboard focus = the same single red border,
+   pressed = red fill with white text. */
 .btn-primary { background: var(--surface-3); border-color: #6e737b; color: var(--text); }
 .btn-secondary { background: rgb(255 255 255 / 0.05); border-color: var(--line-2); }
 .btn-ghost { background: transparent; color: var(--text-2); padding: 0 1rem 0 0.75rem; }
 .btn:hover { border-color: var(--brand); color: var(--text); }
 .btn:focus-visible { border-color: var(--brand); color: var(--text); }
-.btn:active { background: var(--brand); border-color: var(--brand); color: var(--focus-text); }
+.btn:active { background: var(--brand); border-color: var(--brand); color: var(--on-brand); }
 
 /* ---- Small shared pieces ---------------------------------------------------- */
 .tag {
@@ -177,7 +178,6 @@ kbd {
   margin-right: 0.25rem;
 }
 .brand-name { font-weight: 750; font-size: 1.25rem; letter-spacing: -0.02em; }
-.brand-product { font-weight: 450; font-size: 1.25rem; color: var(--text-2); }
 
 .app-nav { display: flex; gap: 0.25rem; }
 .nav-item {
@@ -191,7 +191,7 @@ kbd {
   font-weight: 600;
   font-size: 0.9375rem;
 }
-/* Current page indicator (not a control). The green bar sits on the header's bottom
+/* Current page indicator (not a control). The red bar sits on the header's bottom
    edge, like a tab indicator. */
 .nav-item[aria-current='page'] { color: var(--text); }
 .nav-item[aria-current='page']::after {

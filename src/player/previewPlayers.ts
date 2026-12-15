@@ -3,8 +3,8 @@ import type { RefObject } from 'react'
 import shaka from 'shaka-player'
 
 // Small, low-bitrate Shaka instances used only for previews. They never touch the
-// main player and always use the lowest rendition (360p, ~450 kbit/s on the CGates
-// live stream) so a preview costs little bandwidth and decode time.
+// main player and always use the lowest rendition (360p at most) so a preview costs
+// little bandwidth and decode time.
 
 let polyfilled = false
 function supported(): boolean {
